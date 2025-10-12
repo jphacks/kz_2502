@@ -6,7 +6,7 @@ const sqlite3 = require('sqlite3');
 const db = new sqlite3.Database('mydb2.db');/*アカウント管理用のデータベース*/
 const CDB = new sqlite3.Database('mydb3.db');/*投稿したクイズ解答を管理するデータべーズ*/
 
-const XDB = new sqlite3.Database('mydb4.db');/*AIとチャットと日記としたデータを管理するデータべーズ*/
+const XDB = new sqlite3.Database('mydb4.db');/*ハッカソンでAIとチャットと日記としたデータを管理するデータべース*/
 
 /* GET home page.要改造、ログインなのか新規アカウント作成か */
 router.get('/', (req, res, next) =>{
@@ -160,7 +160,7 @@ router.get('/board2', (req, res, next) =>{/*ログイン機能とやることは
 });
 
 
-/*掲示板に書き込みたいデータをmydb3に保存表示*/
+/*ハッカソンで開発*/
 router.post('/board2',(req,res,next) =>{/*p264*/
 
     if (!req.session.lastActivity) {
@@ -173,7 +173,7 @@ router.post('/board2',(req,res,next) =>{/*p264*/
 
     const con = req.body.con;/*ユーザー側のコメント挿入*/
 
-    const dipy = req.body.dipy;
+    const dipy = req.body.dipy;/*日記をまとめるpythonプログラム起動*/
 
     
 
@@ -187,7 +187,7 @@ router.post('/board2',(req,res,next) =>{/*p264*/
     else {
 
         if (dipy == 1){
-            const { PythonShell } = require('python-shell');
+            const { PythonShell } = require('python-shell');//pythonで日記をAIに編集させる。
 
             
             PythonShell.run('diaryout.py',null,function(err,result){
