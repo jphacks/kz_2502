@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        <title>MemoryChat</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.css" rel="stylesheet" crossorigin="anonymous">
+        <link rel="stylesheet" href="/final/stylesheets/style.css">
+
+    </head>
+<body class="container">
+    <header>
+        <div class="header-inner">
+            <a href="http://localhost:3000/">
+                <img src="/images/quiz_logo.png"alt="QUIZLOGO">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="upload-form">
+            <img src="/images/toukouform.png"alt="TOUKOU_LOGO">
+
+        </div>
+        
+        <form method="POST" action="/hello/board2">
+            <div class="explanation"><!-- アニメーションを追加 -->
+                
+                <p>日頃の行動を日記にまとめましょう!!!</p>
+            </div>
+            <div class="form-group">
+                
+                <label for="chat">AIと対話してみよう!!!</label>
+                <input type="text" name="con"  class="form-control">
+                
+            </div>
+            <input type="submit" value="投稿" class="btn btn-primary"><!-- 書き込まれた情報を/hello/boardにpost送信 -->
+
+            <!-- 日記作成 -->
+             <input type="submit" name="dipy" value=1 class="btn btn-primary">
+             
+
+           
+
+
+
+
+
+
+
+            <div role="main" class="tweet-container">
+            <% for(var i in content2) { %>
+                <% var obj = content2[i]; %>
+                <div class="tweet">
+                    
+                    <div class="tweet-body">
+                        <p><%= obj.res %></p>
+                        
+                    </div>
+                </div>
+            <% } %>
+        </div>
+
+
+
+
+
+
+
+
+
+
+            
+
+            
+
+        </form>
+
+        <img src="/images/toukouitirann.png"alt="TOUKOU_itirann_LOGO">
+
+
+        
+        <div role="main" class="tweet-container">
+            <% for(var i in content1) { %>
+                <% var obj = content1[i]; %>
+                <div class="tweet">
+                    <div class="tweet-header">
+                        <span class="tweet-name"><%= obj.id %></span>
+                    </div>
+                    <div class="tweet-body">
+                        <p><%= obj.day %></p>
+                        <details>
+                            <summary>日記を表示する。</summary>
+                            <p><%= obj.diary %></p>
+                            
+                        </details>
+
+                    </div>
+                </div>
+            <% } %>
+        </div>
+
+
+    </main>
+
+
+    <footer class="footer">
+        
+        <div class="footer-inner">
+            <a href="./index.ejs">
+                <img src="/images/footer.png"alt="FOOTER">
+            </a>
+        </div>
+
+    </footer>
+
+
+    </body>
+</html>

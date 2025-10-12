@@ -1,0 +1,65 @@
+body {
+    background-color: #76bceb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #0f1010d7; /* 背景 */
+    border-bottom: 1px solid #dee2e6; /* 下線 */
+}
+.header-inner img {
+  height: 90px; /* 画像の高さ */
+  margin-right: 10px;
+}
+
+
+.main_concept h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+  
+.tweet-container {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #ffffff; /* 背景を白に */
+  border-radius: 8px; /* 角丸に */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* 軽い影を追加 */
+}
+  
+.tweet {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+  .tweet-header {
+    font-weight: bold;
+    font-size: 14px;
+    color: #1da1f2;
+    margin-bottom: 5px;
+  }
+  
+  .tweet-body {
+    font-size: 14px;
+    color: #14171a;
+  }
+  
+  .tweet-body p {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+img{
+  max-width: 100%;
+
+}
+  
